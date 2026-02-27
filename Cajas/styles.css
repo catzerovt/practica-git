@@ -1,0 +1,26 @@
+*{
+    margin:0px;
+    padding:0px;
+}
+.square {
+    width: 200px;
+    height: 200px;
+
+    background-color:blue;
+    color:white;
+
+    border:solid;
+    border-color: black;
+    border-width: 10px;
+    /*Eje Y , eje X */
+    margin-top:200px;
+    padding:10px;
+
+}
+
+.square-2{
+    width: 200px;
+    height:200px;
+    background-color: green;
+    color:white;
+}

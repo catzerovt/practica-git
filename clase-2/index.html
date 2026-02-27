@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+body {
+    font-family: Arial, sans-serif;
+}
+
+table {
+    border-collapse: collapse;
+    width: 70%;
+}
+
+caption {
+    font-weight: bold;
+    margin: 10px;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 8px;
+    text-align: center;
+}
+
+/* Encabezado */
+thead {
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* Filas alternadas */
+tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+
+/* Pie de tabla */
+tfoot {
+    background-color: #ddd;
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+<h1>Horario Escolar</h1>    
+
+
+<table border="1">
+<caption>Horario de Cursos (Febrero 2026)
+</caption>
+
+<thead>
+    <tr>
+        <th scope="col">Dia</th>
+        <th scope="col">Hora</th>
+        <th scope="col">Tema</th>
+        <th scope="col">Aulas</th>
+    </tr>
+</thead>
+
+<tbody>
+    <tr>
+        <td>Lunes</td>
+        <td>10.00-12:00</td>
+        <td>Literatura</td>
+        <td>Aula 101</td>
+    </tr>
+
+    <tr>
+        <td>Martes</td>
+        <td>5:00-6:00</td>
+        <td>Matematicas</td>
+        <td>Aula 501</td>
+    </tr>
+    
+    <tr>
+        <td>Miercoles</td>
+        <td>7:00-10:00</td>
+        <td>Arte</td>
+        <td>Aula 101</td>
+    </tr>
+
+    <tr>
+        <td>Jueves</td>
+        <td>10:00-12:00</td>
+        <td>Ingles</td>
+        <td>Aula 306</td>
+    </tr>
+
+    <tr>
+        <td>Viernes</td>
+        <td>8:00-10:00</td>
+        <td>CTA</td>
+        <td>Aula 101</td>
+    </tr>
+    
+</tbody>
+
+<tfoot>
+    <tr>
+        <th scope="row">Total</th>
+        <td colspan="3">10 sesiones</td>
+    </tr>
+</tfoot>
+</table>
+</body>
+</html>

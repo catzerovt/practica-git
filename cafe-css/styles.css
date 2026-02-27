@@ -1,0 +1,15 @@
+body { font-family: Arial, sans-serif; }
+
+h1 { color: saddlebrown; }
+
+p { color: #333; }
+
+.card {
+  border: 1px solid #ddd;
+  padding: 12px;
+  margin: 12px 0;
+}
+
+.texto { color: teal; }
+
+#especial { background: #fff3cd; }

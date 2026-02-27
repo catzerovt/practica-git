@@ -1,0 +1,14 @@
+.element{
+    width: 120px;
+    height: 120px;
+    background-color: none;
+    padding: 2px;
+    background-image: url(https://i.pinimg.com/736x/20/1d/10/201d10141fab90b993631da5e5f08de9.jpg);
+    background-size: 120px 120px;
+    background-repeat: no-repeat
+        
+}
+
+.element p{
+    background-color: none;
+}
