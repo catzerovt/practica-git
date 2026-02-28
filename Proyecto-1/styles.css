@@ -1,0 +1,62 @@
+/* ===============================
+   HEADER / NAVBAR STYLES
+=================================== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background-color: #f5f5f5;
+}
+
+/* Navigation Links */
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+}
+
+/* Login Button */
+.login-btn {
+  background-color: #0d0d2b;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+
+/* ===============================
+   CATEGORIES BAR SECTION
+   =============================== */
+
+/* Fondo general de la sección (franja completa) */
+.categories-bar {
+  background-color: orange; /* Color temporal */
+  padding: 15px 0; /* Espacio arriba y abajo */
+}
+
+/* Contenedor interno que organiza los botones */
+.categories-container {
+  display: flex;              /* Coloca los botones en fila */
+  gap: 20px;                  /* Espacio entre botones */
+  justify-content: center;    /* Centra los botones horizontalmente */
+}
+
+/* Estilo base de los botones */
+.categories-container button {
+  background: none;   /* Quita fondo por defecto */
+  border: none;       /* Quita borde por defecto */
+  cursor: pointer;    /* Cambia el cursor al pasar encima */
+}
+
+/* Estado activo (categoría seleccionada) */
+.categories-container .active {
+  font-weight: bold;  /* Resalta el botón activo */
+}
